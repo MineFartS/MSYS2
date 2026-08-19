@@ -157,3 +157,7 @@
 [2026-06-11T15:00:06-0400] [ALPM] installed mingw-w64-ucrt-x86_64-winstorecompat (14.0.0.r92.g818fa6510-1)
 [2026-06-11T15:00:06-0400] [ALPM] transaction completed
 [2026-06-11T15:00:06-0400] [ALPM] running 'texinfo-install.hook'...
+[2026-08-19T09:04:20-0400] [PACMAN] Running 'pacman -S --noconfirm unzip'
+[2026-08-19T09:04:26-0400] [ALPM] transaction started
+[2026-08-19T09:04:26-0400] [ALPM] installed unzip (6.0-3)
+[2026-08-19T09:04:26-0400] [ALPM] transaction completed
